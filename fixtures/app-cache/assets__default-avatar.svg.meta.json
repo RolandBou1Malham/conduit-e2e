@@ -1,0 +1,12 @@
+{
+  "status": 200,
+  "headers": {
+    "accept-ranges": "bytes",
+    "content-length": "449",
+    "content-type": "image/svg+xml",
+    "date": "Tue, 17 Mar 2026 11:15:22 GMT",
+    "etag": "\"69ab058c-1c1\"",
+    "last-modified": "Fri, 06 Mar 2026 16:49:16 GMT",
+    "server": "nginx/1.29.1"
+  }
+}

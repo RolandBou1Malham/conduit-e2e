@@ -1,0 +1,25 @@
+{
+  "name": "conduit-e2e-tests",
+  "version": "1.0.0",
+  "description": "E2E test suite for Conduit (RealWorld Angular app) using Playwright",
+  "scripts": {
+    "setup": "node scripts/cache-app.cjs",
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "test:ui": "playwright test --ui",
+    "test:report": "playwright show-report",
+    "test:smoke": "playwright test --grep @smoke",
+    "test:auth": "playwright test tests/auth.spec.ts",
+    "test:articles": "playwright test tests/article.spec.ts",
+    "test:social": "playwright test tests/social.spec.ts",
+    "test:discovery": "playwright test tests/discovery.spec.ts"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.43.1",
+    "@types/node": "^20.12.7"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

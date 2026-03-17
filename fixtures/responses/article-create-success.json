@@ -1,0 +1,19 @@
+{
+  "article": {
+    "slug": "my-test-article-xk1234",
+    "title": "My Test Article",
+    "description": "Test article description",
+    "body": "This is the test article body content.",
+    "tagList": ["e2e", "playwright"],
+    "createdAt": "2026-03-17T12:00:00.000Z",
+    "updatedAt": "2026-03-17T12:00:00.000Z",
+    "favorited": false,
+    "favoritesCount": 0,
+    "author": {
+      "username": "testuser",
+      "bio": null,
+      "image": "https://api.realworld.io/images/smiley-cyrus.jpeg",
+      "following": false
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "articles": [
+    {
+      "slug": "how-to-learn-javascript-efficiently-abc123",
+      "title": "How to Learn JavaScript Efficiently",
+      "description": "A comprehensive guide to mastering JavaScript from beginner to advanced level",
+      "body": "# Learning JavaScript\n\nJavaScript is the language of the web...",
+      "tagList": ["beginners", "javascript", "programming", "webdev"],
+      "createdAt": "2026-03-17T10:00:00.000Z",
+      "updatedAt": "2026-03-17T10:00:00.000Z",
+      "favorited": false,
+      "favoritesCount": 2,
+      "author": {
+        "username": "johndoe",
+        "bio": null,
+        "image": "https://api.realworld.io/images/smiley-cyrus.jpeg",
+        "following": false
+      }
+    },
+    {
+      "slug": "react-hooks-best-practices-def456",
+      "title": "React Hooks: Best Practices and Common Pitfalls",
+      "description": "Essential patterns and anti-patterns when working with React Hooks",
+      "body": "# React Hooks\n\nHooks revolutionized how we write React components...",
+      "tagList": ["frontend", "hooks", "javascript", "react"],
+      "createdAt": "2026-03-17T09:00:00.000Z",
+      "updatedAt": "2026-03-17T09:00:00.000Z",
+      "favorited": false,
+      "favoritesCount": 2,
+      "author": {
+        "username": "janesmith",
+        "bio": null,
+        "image": "https://api.realworld.io/images/smiley-cyrus.jpeg",
+        "following": false
+      }
+    },
+    {
+      "slug": "building-scalable-apis-ghi789",
+      "title": "Building Scalable APIs with Node.js",
+      "description": "Architectural patterns and best practices for creating robust backend services",
+      "body": "# Scalable APIs\n\nBuilding APIs that scale requires careful planning...",
+      "tagList": ["api", "architecture", "backend", "nodejs"],
+      "createdAt": "2026-03-17T08:00:00.000Z",
+      "updatedAt": "2026-03-17T08:00:00.000Z",
+      "favorited": false,
+      "favoritesCount": 1,
+      "author": {
+        "username": "mikewilson",
+        "bio": null,
+        "image": "https://api.realworld.io/images/smiley-cyrus.jpeg",
+        "following": false
+      }
+    }
+  ],
+  "articlesCount": 3
+}

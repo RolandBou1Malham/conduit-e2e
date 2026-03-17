@@ -1,0 +1,9 @@
+node_modules/
+dist/
+playwright-report/
+test-results/
+.auth/
+*.log
+
+# App cache is intentionally COMMITTED to git so CI can run offline.
+# Do NOT add fixtures/app-cache/ here.

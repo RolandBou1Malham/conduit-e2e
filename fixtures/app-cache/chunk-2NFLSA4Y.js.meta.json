@@ -1,0 +1,14 @@
+{
+  "status": 200,
+  "headers": {
+    "accept-ranges": "bytes",
+    "cache-control": "max-age=31536000, public, immutable",
+    "content-length": "449",
+    "content-type": "application/javascript",
+    "date": "Tue, 17 Mar 2026 11:13:29 GMT",
+    "etag": "\"6978fead-1c1\"",
+    "expires": "Wed, 17 Mar 2027 11:13:29 GMT",
+    "last-modified": "Tue, 27 Jan 2026 18:06:37 GMT",
+    "server": "nginx/1.29.1"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "user": {
+    "email": "newuser@example.com",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MiwidXNlcm5hbWUiOiJuZXd1c2VyIiwiZXhwIjo5OTk5OTk5OTk5fQ.mock-signature-new",
+    "username": "newuser",
+    "bio": null,
+    "image": "https://api.realworld.io/images/smiley-cyrus.jpeg"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "status": 200,
+  "headers": {
+    "cache-control": "no-cache, no-store, must-revalidate",
+    "content-type": "text/html",
+    "date": "Tue, 17 Mar 2026 11:13:27 GMT",
+    "etag": "W/\"69ab058c-8f60\"",
+    "expires": "Tue, 17 Mar 2026 11:13:26 GMT",
+    "last-modified": "Fri, 06 Mar 2026 16:49:16 GMT",
+    "server": "nginx/1.29.1"
+  }
+}
